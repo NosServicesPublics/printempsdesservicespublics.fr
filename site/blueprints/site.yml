@@ -34,16 +34,6 @@ tabs:
       - width: 1
         sections:
           - sections/declared-navigation-menus
-      - width: 1
-        fields:
-          header:
-            label: En-tête
-            extends: fields/layout
-      - width: 1
-        fields:
-          footer:
-            label: Pied de page
-            extends: fields/layout
   orgas:
     label: Orgas
     icon: users

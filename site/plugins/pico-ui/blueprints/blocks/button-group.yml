@@ -1,11 +1,11 @@
 name: Groupe de boutons
-
 icon: circle
-preview: fields
+preview: button-group
 wysiwyg: true
 fields:
   buttons:
     label: Boutons
+    empty: Pas encore de bouton
     type: blocks
     fieldsets:
       - button

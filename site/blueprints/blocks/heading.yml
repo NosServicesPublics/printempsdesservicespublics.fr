@@ -43,3 +43,13 @@ fields:
       - md
       - sm
       - xs
+  mobile_size:
+    label: Taille mobile (optionnel, utilise la taille normale si vide)
+    type: toggles
+    options:
+      - 2xl
+      - xl
+      - lg
+      - md
+      - sm
+      - xs

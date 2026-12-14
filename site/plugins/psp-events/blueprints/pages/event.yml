@@ -1,0 +1,42 @@
+title: Événement
+
+icon: calendar
+
+status:
+  draft:
+    label: Brouillon
+    text: L'événement est encore en mode brouillon. Il ne peut-être vu que par les éditeurs ayant accès au panel d'administration.
+  listed:
+    label: Publié
+    text: L'événement est en ligne et référencé publiquement.
+
+tabs:
+  content:
+    icon: text
+    columns:
+      - width: 1/2
+        fields:
+          eventtitle:
+            label: Titre
+            type: text
+            required: true
+          description:
+            label: Description
+            type: blocks
+            fieldsets:
+              - heading
+              - text
+            required: true
+      - width: 1/2
+        fields:
+          date:
+            label: Date de l'événement
+            type: date
+            required: true
+          placelabel:
+            label: Nom du lieu de l'événement
+            type: text
+          location:
+            label: Lieu de l'événement
+            type: locator
+            liststyle: columns
