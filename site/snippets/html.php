@@ -2,7 +2,7 @@
 <html lang="<?php echo $kirby->language(); ?>" class="no-js" data-theme="light">
 <?php snippet('head'); ?>
 
-<body>
+<body <?php echo attr(['class' => $bodyAttrs ?? '']) ?>>
   <?php snippet('header'); ?>
   <main>
     <div class="main__inner">
@@ -13,11 +13,12 @@
   </main>
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <?php snippet('layouts', ['layouts' => $site->footer()->toLayouts()]); ?>
+      <?php echo $site->getMenu('secondary')->toBlocks() ?>
     </div>
   </footer>
   <?php echo vite()->js("vite.entry.js");?>
   <?php echo vite()->js('scripts/pages/' . $page->id() . '/index.js', try: true);?>
+  <?php echo vite()->js('scripts/templates/' . $page->template() . '/index.js', try: true);?>
   <?php snippet('matomo');?>
   <?php snippet('seo/schemas'); ?>
   <?php snippet('debugbar') ?>

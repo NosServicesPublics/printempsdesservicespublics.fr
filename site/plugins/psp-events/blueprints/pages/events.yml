@@ -1,0 +1,32 @@
+title: Événements
+
+icon: calendar
+
+extends: pages/default
+
+tabs:
+
+  events:
+    label: Événements
+    icon: calendar
+    columns:
+      - width: 1
+        sections:
+          draftevents:
+            type: pages
+            template: event
+            search: true
+            label: Événements en mode brouillon
+            status: draft
+            empty: Aucun événement n'est en mode brouillon
+            limit: 6
+            image: false
+          listedevents:
+            type: pages
+            template: event
+            search: true
+            label: Événements publiés
+            status: listed
+            empty: Aucun événement n'est publié
+            image: false
+            limit: 200

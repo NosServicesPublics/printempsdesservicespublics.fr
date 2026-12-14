@@ -2,12 +2,17 @@
 
 /** phpcs:disable PSR1.Files.SideEffects.FoundWithSymbols */
 
-use Kirby\Uuid\Uuid;
+// load .env.local.php if it exists
+$env = [];
+if (file_exists(__DIR__ . '/env.local.php')) {
+  $env = include __DIR__ . '/env.local.php';
+}
 
-return [
+return A::merge($env, [
   'languages' => true,
   'languages.detect' => true,
-
+  'date.handler' => 'intl',
+  'locale'       => 'fr_FR.utf-8',
   'smartypants' => true,
   'tobimori.seo' => [
     'canonicalBase' => 'https://printempsdesservicespublics.fr',
@@ -61,23 +66,6 @@ return [
     ],
   ],
 
-  'routes' => [
-    [
-      'pattern' => 'menu',
-      'action'  => function () {
-          return Page::factory([
-            'slug' => 'static-menu',
-            'template' => 'static-menu',
-            'model' => 'static-menu',
-            'content' => [
-              'title' => 'Menu statique',
-              'uuid'  => Uuid::generate(),
-            ]
-          ]);
-      }
-    ]
-  ],
-
   "afbora.kirby-minify-html" => [
     "enabled" => true,
     "options" => [
@@ -97,4 +85,4 @@ return [
     ];
   },
 
-];
+]);

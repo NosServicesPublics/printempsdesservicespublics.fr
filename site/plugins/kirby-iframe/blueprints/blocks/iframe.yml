@@ -16,11 +16,11 @@ fields:
     type: text
     default: 400px
   title:
-    label: Title
+    label: Titre
     type: text
-    help: For accessibility purposes
-  useResizer:
-    label: Use iframe resizer
-    type: toggle
-    default: false
-    help: Enable automatic height adjustment based on content
+    help: Pour l'accessibilité
+  # useResizer:
+  #   label: Use iframe resizer
+  #   type: toggle
+  #   default: false
+  #   help: Utiliser iframe resizer pour redimensionner l'iframe automatiquement

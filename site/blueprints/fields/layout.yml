@@ -66,8 +66,11 @@ fieldsets:
             type: embed
 
   menus:
-    - navigation-menu-picker
-    - navigation-menu-definer
+    label: Menus
+    type: group
+    fieldsets:
+      - navigation-menu-picker
+      - navigation-menu-definer
 
   psp:
     open: false

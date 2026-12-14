@@ -20,14 +20,31 @@ fields:
           - button-group
           - card
           - nav
-
+      media:
+        label: Medias
+        type: group
+        fieldsets:
+          - image
+          - video
+          - iframe
+          - embed:
+            name: Média externe
+            icon: youtube
+            fields:
+              embed:
+                type: embed
       text:
         label: Texte
         type: group
         fieldsets:
           - heading
           - text
-
+      styling:
+        label: Style
+        type: group
+        fieldsets:
+          line: true
+          spacing: true
     placeholder: Saisir le contenu repliable ici
     required: true
   toggle:

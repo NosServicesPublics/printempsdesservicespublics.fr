@@ -1,6 +1,8 @@
 name: Bouton
 
 icon: circle
+preview: fields
+wysiwyg: true
 
 label: '{{ label }}'
 
