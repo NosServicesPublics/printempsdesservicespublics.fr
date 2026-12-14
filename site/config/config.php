@@ -14,12 +14,10 @@ return A::merge($env, [
   'date.handler' => 'intl',
   'locale'       => 'fr_FR.utf-8',
   'smartypants' => true,
-  'tobimori.seo' => [
+  'shallowred.meta' => [
     'canonicalBase' => 'https://printempsdesservicespublics.fr',
-    'lang' => 'fr_FR',
-    'sitemap' => [
-      // 'excludeTemplates' => [],
-    ],
+    'locale' => 'fr_FR',
+    'robots.content' => "User-agent: *\nAllow: /\nDisallow: /panel",
   ],
   'shallowred.html-sitemap.ignore' => [
     "error",
